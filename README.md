@@ -1,5 +1,3 @@
-# SURF-Lie-Detector
-
 # Lie Detection Probes for LLMs
 
 This repo investigates whether internal activations of LLMs contain detectable signals of deception. We train and evaluate probing methods on LIARS’ BENCH / custom contrastive datasets using hidden states from models such as Gemma-3-27B.
