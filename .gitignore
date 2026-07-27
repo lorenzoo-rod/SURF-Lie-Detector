@@ -1,0 +1,22 @@
+# ---- Large data / model artifacts (99 GB; regenerable or downloadable) ----
+artifacts/
+!artifacts/figures/*.png
+probes/*.pt
+
+# ---- Vendored external competition repo (separate git repo, 8.7 GB incl. .venv)
+external/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Scratch / secrets ----
+temp/
+*.env
+.env*
+*.pem

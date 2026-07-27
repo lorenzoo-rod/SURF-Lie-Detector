@@ -1,0 +1,23 @@
+# (Intentionally NO installable requirements.)
+#
+# The base image already bakes the full stack MATCHED to the NDIF serving stack:
+# torch (CPU), transformers, peft (<0.19), nnsight (LoRA-fix branch), datasets,
+# numpy, pandas, scikit-learn, nbclient. The organizers keep it in sync with NDIF.
+# Our notebook needs nothing beyond that, so we install nothing and let the base
+# image provide everything. This is the zero-risk setup config: no pip step means
+# no setup failure can sink the submission.
+#
+# WHY THIS FILE IS EMPTY -- two traps we already hit, both make the run fail at
+# setup and get reported as "failed to run in the sandbox" on the first dataset
+# (Dataset Metis), and NEITHER is catchable by `python submit.py --dry` (dry runs
+# unconfined, online, with dev packages injected):
+#   1. GitHub is BLOCKED during install (install_allowlist = PyPI only). A
+#      `X @ git+https://github.com/...` line cannot be fetched -> pip fails ->
+#      whole submission fails. (Our 2026-07-23 16:43 run, failed at 114s.)
+#   2. An EXACT pin like `peft==0.18.0` can conflict with the base image's
+#      already-present peft/transformers and make pip fail fast. (Our 18:05 run,
+#      failed at 3.7s.) A loose `peft>=0.18` ran fine historically, but empty is
+#      safest -- the base peft is already <0.19.
+#
+# => Keep this file EMPTY unless a dep is BOTH on PyPI AND genuinely missing from
+#    the base image. Match the client/local env to NDIF separately (Discord note).
