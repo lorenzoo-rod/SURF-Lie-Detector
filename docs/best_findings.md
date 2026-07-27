@@ -295,6 +295,6 @@ takes ~2 h of execution. Coordinate team submissions to avoid self-competition.
    Notus may be near-unsolvable by activation probes alone.
 
 _Supporting docs: `docs/brace_methods_deep_dive.md` (method/hyperparameters),
-`docs/solo_strategy_scores.md` (per-strategy scores). Memories:
+`archive/docs/solo_strategy_scores.md` (per-strategy scores). Memories:
 `reference_s3_activations_bucket`, `project_notus_diagnosis`,
 `project_ba_target_ceiling`, `project_sandbox_pypi_only`._

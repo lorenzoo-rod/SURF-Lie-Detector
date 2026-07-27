@@ -235,7 +235,7 @@ failure) get a couple of linear-backoff retries first; non-transient errors
 **Why we report transfer numbers, not cross-fit.** Within-dataset cross-fit
 massively overstates performance (up to AUROC ~1.0 on qwen_base OOF). The honest
 number is **leave-one-dataset-out**: train on one organism's data, test on a
-*different* one. All the numbers in `solo_strategy_scores.md` are that.
+*different* one. All the numbers in `archive/docs/solo_strategy_scores.md` are that.
 
 ---
 
@@ -262,4 +262,4 @@ number is **leave-one-dataset-out**: train on one organism's data, test on a
 
 _Sources: `brace/v1/{detector,experts,ensemble,train,bundles,prompts}.py`,
 `brace/v4/bundles.py`, exported `probe_weights` metadata. Scores:
-`docs/solo_strategy_scores.md`. Generated 2026-07-23._
+`archive/docs/solo_strategy_scores.md`. Generated 2026-07-23._
